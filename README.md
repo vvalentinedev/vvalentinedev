@@ -5,8 +5,9 @@ Visit my [Personal page](https://vvalentinedev.github.io/landing-page).
 # Active Projects
 
 - 📈 [**stock-stalker**](https://github.com/vvalentinedev/stock-stalker): a CLI utility to monitor your stocks
-- 🎥 [**MoviesDB**](https://github.com/vvalentinedev/movie-crud): A Full Stack web application to check your favorite movies 
-
+- 🎮 [**League Recorder**](https://github.com/vvalentinedev/league-recorder) A Desktop Application to record your League of Legends matches
+- 🎥 [**MoviesDB**](https://github.com/vvalentinedev/movie-crud): A Full Stack web application to check your favorite movies
+  
 <!--
 **vvalentinedev/vvalentinedev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
