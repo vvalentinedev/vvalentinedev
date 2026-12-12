@@ -6,6 +6,7 @@ Visit my [Personal page](https://vvalentinedev.github.io/landing-page).
 
 - 📈 [**stock-stalker**](https://github.com/vvalentinedev/stock-stalker): a CLI utility to monitor your stocks
 - 🎮 [**League Recorder**](https://github.com/vvalentinedev/league-recorder) A Desktop Application to record your League of Legends matches
+- 📋 [**Better YT Playlists**](https://github.com/vvalentinedev/better-yt-playlists) Browser Extension to add Folders to your YouTube Playlists
 - 🎥 [**MoviesDB**](https://github.com/vvalentinedev/movie-crud): A Full Stack web application to check your favorite movies
   
 <!--
